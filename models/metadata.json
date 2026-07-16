@@ -1,0 +1,13 @@
+{
+    "symbol": "PETR4.SA",
+    "target_column": "Close",
+    "window_size": 60,
+    "train_percentage": 0.7,
+    "validation_percentage": 0.15,
+    "test_percentage": 0.15,
+    "metrics": {
+        "mae": 1.0666250507682218,
+        "rmse": 1.4649636589722925,
+        "mape": 2.8110583270964393
+    }
+}

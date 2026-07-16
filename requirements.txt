@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+tensorflow
+numpy
+pandas
+scikit-learn
+matplotlib
+yfinance
+joblib
+pydantic
+prometheus-fastapi-instrumentator
+pytest
+httpx
